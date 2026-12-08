@@ -1,6 +1,4 @@
-mevcut_bakiye= int(input("Lütfen dolara çevirmek istediğiniz TL miktarını giriniz:"))
-dolar_kuru= float(input("GÜncel dolar kuru değerinmi giriniz:"))
-
-tl_miktarı=mevcut_bakiye*dolar_kuru
-
-print(f"{tl_miktarı} tlniz bulunmaktadır")
+TL_miktarı=int(input("Lütfen TL cinsinden miktarı giriniz: "))
+USD_kuru=float(input("Lütfen USD kuru giriniz: "))
+USD_miktarı=TL_miktarı/USD_kuru
+print(f"{TL_miktarı} TL, {USD_miktarı} USD eder.")
